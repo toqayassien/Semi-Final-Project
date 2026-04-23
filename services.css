@@ -1,0 +1,153 @@
+header{
+    background-image: url(./assets/bed.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 60vh;
+}
+.header-content{
+    height: 100%;
+}
+.header-content h1{
+    color: white;
+    font-family: "Playfair Display", serif;
+}
+main{
+    gap: 50px;
+}
+.services{
+    min-height: 180vh;
+    gap: 30px;
+}
+
+.services .row{
+    gap: 20px;
+}
+@media (max-width: 767px) {
+    .services .row{
+        gap: 5px;
+    }
+    .services h2{
+        font-size: 18px;
+    }
+}
+.services div.service-block{
+    background-color: #FFCC00;
+    width: calc((100% - 40px)/3);
+    height: 300px;
+    gap: 20px;
+}
+@media (max-width: 767px){
+    .services div.service-block{
+        width: calc((100% - 10px)/2);
+        height: 200px;
+        padding: 30px 10px;
+    }
+    .services div.service-block svg{
+        height: 30px;
+        width: 30px;
+    }
+}
+.contact{
+    height: 130px;
+}
+@media (max-width: 767px) {
+    .contact{
+        flex-direction: column;
+        height: unset;
+        gap: 5px;
+    }
+}
+.contact .contact-first, .contact-second, .contact-third{
+    font-weight: bold;
+    font-size: 24px;
+    font-family: "Playfair Display", serif;
+}
+.contact .contact-first{
+    padding: 5px 15px;
+    background-color: black;
+    width: 25%;
+    height: 100%;
+    color: white;
+    gap: 10px;
+}
+.contact .contact-first svg, .contact .contact-third svg{
+    background-color: #FFCC00;
+    padding: 10px;
+}
+.contact .contact-second svg{
+    background-color: black;
+    padding: 10px;
+}
+.contact .contact-second{
+    background-color: #FFCC00;
+    width: 60%;
+    height: 100%;
+    font-size: 30px;
+    gap: 10px   ;
+}
+.contact .contact-third{
+    background-color: gainsboro;
+    width: 25%;
+    height: 100%;
+    color: black;
+    gap: 10px;
+}
+@media (max-width: 991px) {
+    .contact .contact-first, .contact .contact-second, .contact .contact-third{
+        width: 100%;
+        font-size: 18px;
+        padding: 0 5px;
+        flex-direction: column;
+        text-align: center;
+    }
+}
+@media (max-width: 767px) {
+    .contact .contact-first, .contact .contact-second, .contact .contact-third{
+        width: 100%;
+        font-size: 16px;
+        padding: 20px 5px;
+    }
+}
+
+.options{
+    padding: 0 20px;
+    background-color: #FFCC00;
+    width: 60%;
+    height: 60px;
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+.options .or{
+    color: white;
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    transform: rotate(45deg);
+}
+.options .or i{
+    transform: rotate(-45deg);
+    font-family: "Playfair Display", serif;
+}
+@media (max-width: 991px){
+    .options{
+        /* padding: 5px; */
+        width: 80%;
+        font-size: 14px;
+        text-align: center;
+    }
+    .options .or{
+        width: 60px;
+        height: 60px;
+    }
+}
+@media (max-width: 767px) {
+    .options{
+        width: 90%;
+        justify-content: space-between;
+        padding: 0;
+    }
+    .options .or{
+        padding: unset;
+    }
+}

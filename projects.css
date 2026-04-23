@@ -1,0 +1,58 @@
+header{
+    background-image: url(./assets/bed.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 60vh;
+}
+.header-content{
+    height: 100%;
+}
+.header-content h1{
+    color: white;
+    font-family: "Playfair Display", serif;
+}
+.projects{
+    padding: 100px 0;
+    min-height: 150vh;
+    margin: auto;
+    gap: 25px;
+}
+@media (max-width: 767px) {
+    .projects{
+        gap: 10px;
+    }
+}
+.projects .project{
+    padding: 0;
+    width: calc((100% - 50px) / 3);
+    /* min-height: 400px; */
+    background-color: black;
+    color: #ffcc00;
+    font-family: "Playfair Display", serif;
+}
+@media (max-width: 767px) {
+    .projects .project{
+        width: calc((100% - 10px)/2);
+        min-height: unset;
+    }
+    .projects{
+        min-height: unset;
+        padding: 50px 0;
+    }
+}
+.projects .project img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.projects .project h2{
+    padding: 20px;
+    font-weight: bold;
+    font-size: 26px;
+}
+@media (max-width: 991px) {
+    .projects .project h2{
+        font-size: 16px;
+        padding: 5px;
+    }
+}
